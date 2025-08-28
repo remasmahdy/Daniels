@@ -1,0 +1,480 @@
+#home{
+   background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url(../imgs/bg.jpg);
+   background-position: center;
+   background-size: cover;
+}
+
+#home h1::after{
+    content: '';
+    animation: typing 5s infinite alternate ;
+}
+@keyframes typing {
+    0% {
+        content: "|";
+    }
+    4% {
+        content: "D|";
+    }
+    5% {
+        content: "De|";
+    }
+    7% {
+        content: "Dev|";
+    }
+    9% {
+        content: "Deve|";
+    }
+    12% {
+        content: "Devel|";
+    }
+    14% {
+        content: "Develo|";
+    }
+    16% {
+        content: "Develop|";
+    }
+    15% {
+        content: "Develope|";
+    }
+    22% {
+        content: "Developer|";
+    }
+    25% {
+        content: "Develope|";
+    }
+    26% {
+        content: "Develop|";
+    }
+    28% {
+        content: "Develo|";
+    }
+    30% {
+        content: "Devel|";
+    }
+    32% {
+        content: "Deve|";
+    }
+    34% {
+        content: "Dev|";
+    }
+    36% {
+        content: "De|";
+    }
+    38% {
+        content: "D|";
+    }
+    40% {
+        content: "De|";
+    }
+    42% {
+        content: "Des|";
+    }
+    44% {
+        content: "Desi|";
+    }
+    46% {
+        content: "Desig|";
+    }
+    48% {
+        content: "Design|";
+    }
+    50% {
+        content: "Designe|";
+    }
+    54% {
+        content: "Designer|";
+    }
+    58% {
+        content: "Designe|";
+    }
+    59% {
+        content: "Design|";
+    }
+    60% {
+        content: "Desig|";
+    }
+    61% {
+        content: "Desi|";
+    }
+    62% {
+        content: "Des|";
+    }
+    64% {
+        content: "De|";
+    }
+    68% {
+        content: "D|";
+    }
+    70% {
+        content: "L|";
+    }
+    72% {
+        content: "La|";
+    }
+    75% {
+        content: "Lar|";
+    }
+    80% {
+        content: "Larr|";
+    }
+    82% {
+        content: "Larry|";
+    }
+    84% {
+        content: "Larry |";
+    }
+    86% {
+        content: "Larry D|";
+    }
+    90% {
+        content: "Larry Da|";
+    }
+    92% {
+        content: "Larry Dan|";
+    }
+     94% {
+        content: "Larry Dani|";
+    }
+     96% {
+        content: "Larry Danie|";
+    }
+    100% {
+        content: "Larry Daniel|";
+    }
+}
+/* =================================navbar====================================== */
+@font-face {
+    font-family:Montserrat ;
+    src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+}
+h5{
+ font-family:Montserrat ;
+ font-size: 70px;
+ line-height: 55px;
+ font-weight: 600px;
+}
+h1{
+   font-family:Montserrat ;
+  font-size: 60px;
+  line-height: 72px; 
+ font-weight: 200px;
+ font-style: normal;
+}
+ a.nav-link{
+    color:inherit;
+    font-family:Poppins;
+    font-size: 14px; 
+    font-weight: 400;
+    line-height: 20px;
+} 
+ 
+@font-face {
+    font-family:Poppins ;
+    src: url(../fonts/Poppins-Regular.ttf);
+
+}
+a.navbar-brand{
+    font-family:Montserrat ;
+  font-size: 18px;
+  line-height: 26px; 
+ font-weight: 800px;
+ font-style: normal;
+}
+.navbar-nav .nav-link.active{
+    color: inherit;
+    border-bottom: 2px solid rgb(0, 0, 0);
+}
+.navbar-nav {
+    --bs-nav-link-hover-color: ;
+
+}
+
+/* ======================about==================== */
+
+.hero-img:after {
+    content: "";
+    width: 85%;
+    height: 85%;
+    position: absolute;
+    left: 20px;
+    bottom: -20px;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    z-index: -1;
+}
+.myp{
+    max-width: 850px;
+}
+.myp2{
+    max-width: 600px;
+}
+.myp3{
+    max-width: 320px;
+}
+h3{
+   font-family:Montserrat ;
+ font-size: 30px;
+ line-height: 33px;
+ font-weight: 800;
+} 
+p{
+    font-family:Poppins;
+    font-size: 14px; 
+    font-weight: 400;
+    line-height: 25px;
+}
+button.btn.btn1{
+    color: white;
+    background: #1c1c1c;
+    transition: all 0.2s;
+}
+button.btn.btn1:hover{
+    color: #1c1c1c;
+    background-color: white;
+    border: 1px solid  #1c1c1c;
+}
+/* ===================services============== */
+.icon {
+    font-size: 30px;
+    margin-bottom: 20px;
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    background: #f4f4f4;
+    border-radius: 50%;
+    -webkit-transition: all 0.5s;
+    transition: all 0.5s;
+}
+span{
+    display: inline-block;
+}
+.item{
+    padding: 50px 20px;
+    box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+.item:hover{
+   .icon{
+      background: #1c1c1c;
+      color: #f4f4f4;
+    }
+      
+    
+}
+.item p{
+    font-family:Poppins;
+    font-size: 14px; 
+    font-weight: 400;
+    line-height: 22px;
+}
+h6{
+ font-family:Montserrat ;
+ font-size: 18px;
+ line-height: 26px;
+ font-weight: 800px;
+
+}
+.services-h3{
+    margin-bottom: 50px;
+    text-align: center;
+  
+    
+}
+.services-h3 h3{
+       font-family:Montserrat ;
+ font-size: 40px;
+ line-height: 44px;
+ font-weight: 990;
+ position: relative;
+ display: inline-block;
+ z-index: 4;
+ 
+}
+.services-h3 h3:after {
+    content: "";
+    width: 100%;
+    height: 30px;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    z-index: -1;
+}
+
+.services-nav .nav-item .nav-link.active{
+    color: inherit;
+    border-bottom: 2px solid rgb(0, 0, 0);
+
+}
+/* ==============works================ */
+.layer{
+    width: 95%;
+    height: 95%;
+    top:1px;
+    bottom: 1px;
+    left: 1px;
+    right:1px;
+    background-color: rgb(255, 255, 255);
+    opacity: 0;
+    transition: all 0.7s;
+}
+.works-icons{
+    font-size: 15px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #1c1c1c;
+    color: #f4f4f4;
+    transition: all 0.7s;
+}
+
+ .content{
+    top: 100%;
+    transition: all 0.7s;
+ }
+.content h6{
+ font-family:Montserrat ;
+ font-size: 13px;
+ line-height: 12px;
+ font-weight: 700px;
+
+}
+.photo:hover{
+    .content{
+        top:40%;
+    }
+}
+.photo:hover{
+    .layer{
+        opacity: 1;
+    }
+}
+.works-icons:hover{
+    color: #1c1c1c;
+    background-color: #f4f4f4;
+    border: #1c1c1c 1px solid;
+}
+.nav-tabs {
+    
+    --bs-nav-tabs-border-color:none;
+    --bs-nav-tabs-border-radius: none;
+    --bs-nav-tabs-link-hover-border-color: none;
+    --bs-nav-tabs-link-active-color: none;
+    --bs-nav-tabs-link-active-bg:none;
+    --bs-nav-tabs-link-active-border-color:none ;
+    --bs-nav-tabs-border-width: none;
+    
+}
+
+.nav {
+    --bs-nav-link-padding-x: 1rem;
+    --bs-nav-link-padding-y: 0.5rem;
+    --bs-nav-link-font-weight: ;
+    --bs-nav-link-color: none;
+    --bs-nav-link-hover-color: none;
+   font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-left: 0;
+    margin-bottom: 5px;
+    list-style: none;
+}
+/* =====================clients=============== */
+.w-10{
+    width: 80px;
+}
+.clients-content h6{
+ font-family:Montserrat ;
+ font-size: 16px;
+ line-height: 18px;
+ font-weight: 600px;
+}
+.carousel-indicators [data-bs-target]{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 10px;
+    background-color: #7e7d7d;
+}
+.carousel-indicators{
+    bottom: -90px;
+}
+/* =====================numbers================ */
+
+/* =====================team====================== */
+.works-icons2{
+    font-size: 22px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #1c1c1c;
+    color: #f4f4f4;
+    transition: all 0.7s;
+}
+.works-icons2:hover{
+    color: #1c1c1c;
+    background-color: #f4f4f4;
+    border: #1c1c1c 1px solid;
+}
+.layer2{
+    width: 95%;
+    height: 95%;
+    top:1px;
+    bottom: 1px;
+    left: 1px;
+    right:1px;
+    background-color: rgb(255, 255, 255);
+    opacity: 0;
+    transition: all 0.7s;
+}
+.photo.team:hover{
+    .layer2{
+        opacity:85%;
+    }
+    img{scale: 1.1;} 
+}
+.photo.team img{
+    transition: all 0.7s;
+}
+.img-text {
+    padding: 10px;
+    color: #fff;
+    text-align: center;
+    h5{
+ font-family:Montserrat ;
+ font-size: 25px;
+ line-height: 28px;
+ font-weight: 500px;
+}
+h5{
+ font-family:Montserrat ;
+ font-size: 20px;
+ line-height: 22px;
+ font-weight: 700px;
+}
+}
+/* ================contact=========== */
+.icon2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    background: #f4f4f4;
+    border-radius: 50%;
+    -webkit-transition: all 0.5s;
+    transition: all 0.5s;
+}
+.icon2:hover{
+      background: #1c1c1c;
+      color: #f4f4f4;
+}
+/* ================footer============ */
+footer{
+p{color: #748182;}
+    background-color: #1c1c1c;
+}
